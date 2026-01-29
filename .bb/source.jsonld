@@ -1,0 +1,10 @@
+{
+  "@context": {"@vocab": "https://schema.org/", "dcterms": "http://purl.org/dc/terms/"},
+  "@type": "DataDownload",
+  "name": "IUPHAR/BPS Guide to PHARMACOLOGY Ligands",
+  "url": "https://www.guidetopharmacology.org/DATA/ligands.csv",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "IUPHAR/BPS Guide to PHARMACOLOGY",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Harding SD, Armstrong JF, Faccenda E, Southan C, Alexander SPH, Davenport AP, Pawson AJ, Spedding M, Davies JA; NC-IUPHAR. The IUPHAR/BPS Guide to PHARMACOLOGY in 2018: updates and expansion to encompass the new guide to IMMUNOPHARMACOLOGY. Nucl. Acids Res. (2018) 46 (D1): D1091-D1106."
+}

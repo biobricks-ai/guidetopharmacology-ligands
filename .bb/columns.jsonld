@@ -1,0 +1,81 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "columns": [
+    {
+      "name": "ligand_id",
+      "@type": "schema:identifier",
+      "description": "IUPHAR/BPS Guide to PHARMACOLOGY Ligand ID",
+      "dataType": "integer"
+    },
+    {
+      "name": "name",
+      "@type": "schema:name",
+      "description": "Ligand name",
+      "dataType": "string"
+    },
+    {
+      "name": "type",
+      "@type": "schema:category",
+      "description": "Ligand type (e.g., Synthetic organic, Metabolite, Peptide)",
+      "dataType": "string"
+    },
+    {
+      "name": "approved",
+      "@type": "schema:Boolean",
+      "description": "Whether the drug is approved",
+      "dataType": "string"
+    },
+    {
+      "name": "withdrawn",
+      "@type": "schema:Boolean",
+      "description": "Whether the drug is withdrawn",
+      "dataType": "string"
+    },
+    {
+      "name": "pubchem_cid",
+      "@type": "cheminf:CHEMINF_000140",
+      "description": "PubChem Compound ID",
+      "dataType": "integer"
+    },
+    {
+      "name": "chembl_id",
+      "@type": "cheminf:CHEMINF_000407",
+      "description": "ChEMBL Identifier",
+      "dataType": "string"
+    },
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string",
+      "dataType": "string"
+    },
+    {
+      "name": "inchikey",
+      "@type": "cheminf:CHEMINF_000059",
+      "description": "InChIKey",
+      "dataType": "string"
+    },
+    {
+      "name": "inchi",
+      "@type": "cheminf:CHEMINF_000113",
+      "description": "Standard InChI",
+      "dataType": "string"
+    },
+    {
+      "name": "iupac_name",
+      "@type": "cheminf:CHEMINF_000107",
+      "description": "IUPAC Name",
+      "dataType": "string"
+    },
+    {
+      "name": "inn",
+      "@type": "schema:name",
+      "description": "International Nonproprietary Name",
+      "dataType": "string"
+    }
+  ]
+}

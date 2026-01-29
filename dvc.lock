@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 8381be3c8687ef142123c69e6293612b
+      size: 525
+    outs:
+    - path: download/ligands.csv
+      hash: md5
+      md5: 2ae7ee78aaab11b3813d2f1584726b0c
+      size: 6651352
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+    - path: download/ligands.csv
+      hash: md5
+      md5: 2ae7ee78aaab11b3813d2f1584726b0c
+      size: 6651352
+    - path: stages/02_build.py
+      hash: md5
+      md5: b9e31039b6cb621d494262c30cb0d21b
+      size: 1845
+    outs:
+    - path: brick/guidetopharmacology_ligands.parquet
+      hash: md5
+      md5: 948fb57010bbf733d7168db57e07c01e
+      size: 3428838
