@@ -1,0 +1,189 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "prov:Entity",
+  "schema:name": "guidetopharmacology-ligands validation report",
+  "prov:generatedAtTime": "2026-07-03T18:38:43Z",
+  "bb:validator": "tools/bb_validate.py",
+  "bb:verdict": "PASS",
+  "bb:summary": {
+    "n_parquet_files": 1,
+    "total_rows": 13856,
+    "total_bytes": 3504128,
+    "note": ""
+  },
+  "bb:deterministic_checks": [
+    {
+      "file": "guidetopharmacology_ligands.parquet",
+      "path": "/mnt/raid2/biobricks/guidetopharmacology-ligands/brick/guidetopharmacology_ligands.parquet",
+      "rows": 13856,
+      "cols": 26,
+      "bytes": 3504128,
+      "columns": [
+        {
+          "name": "ligand_id",
+          "type": "int64"
+        },
+        {
+          "name": "name",
+          "type": "large_string"
+        },
+        {
+          "name": "species",
+          "type": "large_string"
+        },
+        {
+          "name": "type",
+          "type": "large_string"
+        },
+        {
+          "name": "approved",
+          "type": "large_string"
+        },
+        {
+          "name": "withdrawn",
+          "type": "large_string"
+        },
+        {
+          "name": "labelled",
+          "type": "large_string"
+        },
+        {
+          "name": "radioactive",
+          "type": "large_string"
+        },
+        {
+          "name": "pubchem_sid",
+          "type": "double"
+        },
+        {
+          "name": "pubchem_cid",
+          "type": "int64"
+        },
+        {
+          "name": "uniprot_id",
+          "type": "large_string"
+        },
+        {
+          "name": "ensembl_id",
+          "type": "large_string"
+        },
+        {
+          "name": "chembl_id",
+          "type": "large_string"
+        },
+        {
+          "name": "ligand_subunit_ids",
+          "type": "large_string"
+        },
+        {
+          "name": "ligand_subunit_name",
+          "type": "large_string"
+        },
+        {
+          "name": "ligand_subunit_uniprot_ids",
+          "type": "large_string"
+        },
+        {
+          "name": "ligand_subunit_ensembl_ids",
+          "type": "large_string"
+        },
+        {
+          "name": "iupac_name",
+          "type": "large_string"
+        },
+        {
+          "name": "inn",
+          "type": "large_string"
+        },
+        {
+          "name": "synonyms",
+          "type": "large_string"
+        },
+        {
+          "name": "smiles",
+          "type": "large_string"
+        },
+        {
+          "name": "inchikey",
+          "type": "large_string"
+        },
+        {
+          "name": "inchi",
+          "type": "large_string"
+        },
+        {
+          "name": "gtoimmupdb",
+          "type": "large_string"
+        },
+        {
+          "name": "gtompdb",
+          "type": "large_string"
+        },
+        {
+          "name": "antibacterial",
+          "type": "large_string"
+        }
+      ],
+      "null_fraction": {
+        "ligand_id": 0.0,
+        "name": 0.0,
+        "species": 0.937717,
+        "type": 0.0,
+        "approved": 0.839925,
+        "withdrawn": 0.991484,
+        "labelled": 0.952223,
+        "radioactive": 0.955398,
+        "pubchem_sid": 0.00931,
+        "pubchem_cid": 0.171045,
+        "uniprot_id": 0.931726,
+        "ensembl_id": 0.941397,
+        "chembl_id": 0.481741,
+        "ligand_subunit_ids": 0.996175,
+        "ligand_subunit_name": 0.996175,
+        "ligand_subunit_uniprot_ids": 0.996175,
+        "ligand_subunit_ensembl_ids": 0.996175,
+        "iupac_name": 0.268404,
+        "inn": 0.715719,
+        "synonyms": 0.271363,
+        "smiles": 0.172272,
+        "inchikey": 0.172272,
+        "inchi": 0.173282,
+        "gtoimmupdb": 0.884599,
+        "gtompdb": 0.98968,
+        "antibacterial": 0.945294
+      },
+      "all_null_columns": [],
+      "sample_rows": 13856,
+      "sample_dup_fraction": 0.0,
+      "sample_constant_columns": [],
+      "smiles_column": "smiles",
+      "smiles_valid_fraction_sampled": 0.998,
+      "smiles_sampled": 2000,
+      "warnings": [],
+      "status": "PASS"
+    }
+  ],
+  "bb:datapackage_conformance": null,
+  "bb:web_validation": {
+    "bb:performed_at": "2026-07-03T18:40:00Z",
+    "bb:method": "WebSearch",
+    "bb:source": "guidetopharmacology.org / NAR 2026 / GtoPdb blog release 2026.1",
+    "bb:expected_scale": "~12,000-13,700 ligands (GtoPdb release 2026.1 reports 13,721 total ligands)",
+    "bb:observed_rows": 13856,
+    "bb:built_from_version": "GtoPdb 2026.2 (published 2026-06-15)",
+    "bb:scale_consistent": true,
+    "bb:key_columns_present": [
+      "ligand_id",
+      "name",
+      "type",
+      "smiles",
+      "inchikey"
+    ],
+    "bb:key_columns_confirmed": true,
+    "bb:confidence": "high",
+    "bb:notes": "Row count (13,856) matches the expected GtoPdb ligand-catalog scale; the extra rows vs the 13,721 figure reflect the newer 2026.2 release. All key columns present with 0.998 sampled SMILES validity."
+  }
+}

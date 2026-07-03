@@ -10,15 +10,15 @@ stages:
     outs:
     - path: download/ligands.csv
       hash: md5
-      md5: 2ae7ee78aaab11b3813d2f1584726b0c
-      size: 6651352
+      md5: 223ebac77a59862619d82f7f8da6d8a3
+      size: 6786509
   build:
     cmd: .venv/bin/python stages/02_build.py
     deps:
     - path: download/ligands.csv
       hash: md5
-      md5: 2ae7ee78aaab11b3813d2f1584726b0c
-      size: 6651352
+      md5: 223ebac77a59862619d82f7f8da6d8a3
+      size: 6786509
     - path: stages/02_build.py
       hash: md5
       md5: b9e31039b6cb621d494262c30cb0d21b
@@ -26,5 +26,5 @@ stages:
     outs:
     - path: brick/guidetopharmacology_ligands.parquet
       hash: md5
-      md5: 948fb57010bbf733d7168db57e07c01e
-      size: 3428838
+      md5: 43e576aabd6412c561de68d7ec30e013
+      size: 3504128
